@@ -7,14 +7,14 @@ with Redis-backed guardrails, virality scoring, and a smart notification engine.
 
 ## Tech Stack
 
-| Layer        | Technology                     |
-|--------------|-------------------------------|
-| Runtime      | Java 17, Spring Boot 3.2      |
-| Database     | PostgreSQL 15                 |
-| Cache/State  | Redis 7                       |
-| ORM          | Spring Data JPA / Hibernate   |
-| Build        | Maven                         |
-| Containers   | Docker + Docker Compose       |
+| Layer        | Technology                  |
+|--------------|-----------------------------|
+| Runtime      | Java 25, Spring Boot 3.5    |
+| Database     | PostgreSQL 18               |
+| Cache/State  | Redis 7                     |
+| ORM          | Spring Data JPA / Hibernate |
+| Build        | Maven                       |
+| Containers   | Docker + Docker Compose     |
 
 ---
 
